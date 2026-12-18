@@ -1,0 +1,105 @@
+site_name: Шаблон arc42
+site_description: Шаблон документации архитектуры по arc42 с разделом требований и ADR
+site_url: https://trofimovelijah.github.io/arc42_template/
+repo_url: https://github.com/trofimovelijah/arc42_template
+repo_name: trofimovelijah/arc42_template
+edit_uri: ""
+
+docs_dir: docs
+
+theme:
+  name: material
+  language: ru
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: blue
+      toggle:
+        icon: material/weather-sunny
+        name: Переключить на тёмную тему
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: blue
+      toggle:
+        icon: material/weather-night
+        name: Переключить на светлую тему
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - toc.follow
+
+extra:
+  version:
+    provider: mike
+    default: latest
+
+plugins:
+  - search:
+      lang: ru
+  - git-revision-date-localized:
+      type: date
+      fallback_to_build_date: true
+  # Рендер mermaid в статичные SVG при сборке. Включается переменной окружения (CI);
+  # без неё диаграммы рендерятся в браузере читателя.
+  - mermaid-to-svg:
+      enabled_if_env: MERMAID_BUILD_RENDER
+      output_dir: assets/mermaid
+      theme: default
+      mermaid_config:
+        theme: default
+      puppeteer_config: scripts/mermaid-puppeteer.json
+      error_on_fail: true
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - def_list
+  - footnotes
+  - tables
+  - toc:
+      permalink: true
+      title: Содержание
+      toc_depth: 2
+  - pymdownx.details
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tasklist:
+      custom_checkbox: true
+
+use_directory_urls: true
+strict: false
+
+nav:
+  - Главная: index.md
+  - arc42:
+      - Паспорт системы: arc42/index.md
+      - 1. Введение и цели: arc42/01-introduction-and-goals.md
+      - 2. Ограничения: arc42/02-constraints.md
+      - 3. Контекст и рамки: arc42/03-context-and-scope.md
+      - 4. Стратегия решения: arc42/04-solution-strategy.md
+      - 5. Строительные блоки: arc42/05-building-block-view.md
+      - 6. Время выполнения: arc42/06-runtime-view.md
+      - 7. Развёртывание: arc42/07-deployment-view.md
+      - 8. Сквозные концепции: arc42/08-crosscutting-concepts.md
+      - 9. Архитектурные решения: arc42/09-architecture-decisions.md
+      - 10. Качество: arc42/10-quality-requirements.md
+      - 11. Риски и долг: arc42/11-risks-and-technical-debt.md
+      - 12. Глоссарий: arc42/12-glossary.md
+  - ADR:
+      - Статусы и правила: adr/README.md
+      - ADR-0001. Образец: adr/ADR-0001-template.md
+  - Исследования: research/index.md
+  - О шаблоне и лицензии: about.md
