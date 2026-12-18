@@ -1,0 +1,6 @@
+# Версии не закреплены: перед первым релизом зафиксировать (pip freeze) после успешной сборки.
+mkdocs-material
+mike
+mkdocs-git-revision-date-localized-plugin
+# рендер mermaid-блоков в SVG при сборке (требует mmdc из @mermaid-js/mermaid-cli)
+mkdocs-mermaid-to-svg
