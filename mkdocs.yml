@@ -6,6 +6,8 @@ repo_name: trofimovelijah/arc42_template
 edit_uri: ""
 
 docs_dir: docs
+exclude_docs: |
+  /README.md
 
 theme:
   name: material
