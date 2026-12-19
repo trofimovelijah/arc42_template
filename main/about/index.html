@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Шаблон документации архитектуры по arc42 с разделом требований и ADR">
+        <meta name="description" content="Шаблон документации проекта — проектирование, ADR и отчёт об исследовании">
       
       
       
@@ -25,7 +25,7 @@
     
     
       
-        <title>О шаблоне и лицензии - Шаблон arc42</title>
+        <title>О шаблоне и лицензии - Шаблон документации проекта</title>
       
     
     
@@ -96,7 +96,7 @@
 
 <header class="md-header" data-md-component="header">
   <nav class="md-header__inner md-grid" aria-label="Верхний колонтитул">
-    <a href=".." title="Шаблон arc42" class="md-header__button md-logo" aria-label="Шаблон arc42" data-md-component="logo">
+    <a href=".." title="Шаблон документации проекта" class="md-header__button md-logo" aria-label="Шаблон документации проекта" data-md-component="logo">
       
   
   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
@@ -110,7 +110,7 @@
       <div class="md-header__ellipsis">
         <div class="md-header__topic">
           <span class="md-ellipsis">
-            Шаблон arc42
+            Шаблон документации проекта
           </span>
         </div>
         <div class="md-header__topic" data-md-component="header-topic">
@@ -254,7 +254,7 @@
           
   
   
-  arc42
+  Проектирование
 
         </a>
       </li>
@@ -345,13 +345,13 @@
 
 <nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Навигация" data-md-level="0">
   <label class="md-nav__title" for="__drawer">
-    <a href=".." title="Шаблон arc42" class="md-nav__button md-logo" aria-label="Шаблон arc42" data-md-component="logo">
+    <a href=".." title="Шаблон документации проекта" class="md-nav__button md-logo" aria-label="Шаблон документации проекта" data-md-component="logo">
       
   
   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
 
     </a>
-    Шаблон arc42
+    Шаблон документации проекта
   </label>
   
     <div class="md-nav__source">
@@ -425,7 +425,7 @@
   <span class="md-ellipsis">
     
   
-    arc42
+    Проектирование
   
 
     
@@ -441,7 +441,7 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    arc42
+    Проектирование
   
 
           </label>
@@ -1382,12 +1382,14 @@
 
 
 <h1 id="_1">О шаблоне и лицензии<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h1>
-<p>Структура и пояснительные тексты разделов в <code>docs/arc42/</code> основаны на шаблоне <a href="https://arc42.org/">arc42</a> (авторы — Peter Hruschka и Gernot Starke). Шаблон распространяется по лицензии <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>; условия приведены на странице <a href="https://arc42.org/license/">arc42 License</a>.</p>
+<p>Структура и пояснительные тексты раздела «Проектирование» (<code>docs/arc42/</code>) основаны на шаблоне <a href="https://arc42.org/">arc42</a> (авторы — Peter Hruschka и Gernot Starke). Шаблон распространяется по лицензии <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>; условия приведены на странице <a href="https://arc42.org/license/">arc42 License</a>.</p>
 <h2 id="_2">Что изменено<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h2>
 <ul>
-<li>Подсказки переписаны по-русски и сокращены.</li>
+<li>Подсказки раздела «Проектирование» переписаны по-русски и сокращены.</li>
 <li>В разделе 1 подраздел 1.3 отведён под требования, цели по качеству перенесены в 1.4, заинтересованные стороны — в 1.5.</li>
-<li>Добавлены разделы ADR и исследований, а также сборка сайта.</li>
+<li>Добавлен раздел <strong>ADR</strong> (архитектурные решения).</li>
+<li>Добавлен многостраничный шаблон отчёта в разделе <strong>«Исследования»</strong> (<code>docs/research/</code>): структура сопоставлена с разделами 5.3, 5.7–5.11 ГОСТ 7.32—2017 без требования жёсткого оформления по стандарту. Ссылка на ГОСТ 7.32—2017 носит справочный характер и не означает полного соответствия стандарту оформления отчёта о НИР.</li>
+<li>Настроена сборка сайта на MkDocs Material с рендерингом Mermaid-диаграмм при сборке (CI).</li>
 </ul>
 <h2 id="_3">Условия повторного использования<a class="headerlink" href="#_3" title="Permanent link">&para;</a></h2>
 <p>Адаптации текста шаблона, которые вы распространяете за пределами своей организации, публикуются на тех же условиях CC BY-SA 4.0 с указанием авторов arc42 и изменений. Содержимое, которое вы пишете по этому шаблону, под CC BY-SA не попадает: так сказано в FAQ arc42 по лицензии.</p>
@@ -1412,7 +1414,7 @@
     <span class="md-icon" title="Последнее обновление">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="18 декабря 2026 г. 18:33:22 UTC">18 декабря 2026 г.</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="19 декабря 2026 г. 08:15:42 UTC">19 декабря 2026 г.</span>
   </span>
 
     
