@@ -106,5 +106,13 @@ nav:
   - ADR:
       - Статусы и правила: adr/README.md
       - ADR-0001. Образец: adr/ADR-0001-template.md
-  - Исследования: research/index.md
+  - Исследования:
+      - Паспорт отчёта: research/index.md
+      - 1. Резюме: research/01-summary.md
+      - 2. Постановка и связь с arc42: research/02-scope-and-context.md
+      - 3. Методика и стенд: research/03-methodology-and-setup.md
+      - 4. Реализация и отладка: research/04-implementation-and-debug.md
+      - 5. Результаты и оценка: research/05-results-and-evaluation.md
+      - 6. Выводы и рекомендации: research/06-conclusions.md
+      - 7. Источники и приложения: research/07-references-and-appendices.md
   - О шаблоне и лицензии: about.md
